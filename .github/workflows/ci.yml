@@ -5,6 +5,6 @@ permissions:
   id-token: write
 jobs:
   ci:
-    uses: edithatogo/repository-standards/.github/workflows/rust-ci.yml@90695c673d4f81e3091b0013ad30887106009fa1 # main
+    uses: edithatogo/repository-standards/.github/workflows/rust-ci.yml@a7370685d174a10c9512fe84c9a3ffb9fca3ca1a # main
   supply-chain:
     uses: edithatogo/repository-standards/.github/workflows/rust-dependency-policy.yml@3fa29fff49268393e427ca3043fb6e1f0e49f877 # v1 pilot
