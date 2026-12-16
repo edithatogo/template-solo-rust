@@ -16,6 +16,17 @@
       ],
       "automerge": false,
       "platformAutomerge": false
+    },
+    {
+      "description": "Qualify shared Rust workflow updates before merging",
+      "matchManagers": [
+        "github-actions"
+      ],
+      "matchPackageNames": [
+        "edithatogo/repository-standards"
+      ],
+      "automerge": false,
+      "platformAutomerge": false
     }
   ]
 }
