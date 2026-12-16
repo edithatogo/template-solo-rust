@@ -1,6 +1,32 @@
 {
-  "extends": ["github>edithatogo/renovate-config"],
+  "extends": [
+    "github>edithatogo/renovate-config"
+  ],
   "dependencyDashboard": {
     "enabled": true
-  }
+  },
+  "pre-commit": {
+    "enabled": true
+  },
+  "packageRules": [
+    {
+      "description": "Qualify external pre-commit hook updates before merging",
+      "matchManagers": [
+        "pre-commit"
+      ],
+      "automerge": false,
+      "platformAutomerge": false
+    },
+    {
+      "description": "Qualify shared Rust workflow updates before merging",
+      "matchManagers": [
+        "github-actions"
+      ],
+      "matchPackageNames": [
+        "edithatogo/repository-standards"
+      ],
+      "automerge": false,
+      "platformAutomerge": false
+    }
+  ]
 }
